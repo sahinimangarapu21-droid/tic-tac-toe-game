@@ -1,0 +1,74 @@
+#id1{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.class1{
+    height: 100px;
+    width: 100px;
+    background-color:rgb(253, 254, 190);
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    margin-top: 10px;
+    border-radius: 15%;
+    color: black;
+    justify-content: center;
+    font-size: large;
+    border: none;
+    
+
+
+}
+h1{
+    text-align: center;
+}
+body{
+    background-color: rgb(72, 122, 122);
+    
+
+}
+#id3{
+    
+    display: flex;
+    justify-content: center;
+    color: white;
+    margin-top: 10px;
+}
+#resetbutton{
+    align-self:center ;
+    width: 120px;
+    background-color: black;
+    color: white;
+    height: 40px;
+    border-radius: 10%;
+
+}
+#startbutton{
+    align-self:center ;
+    width: 120px;
+    background-color: black;
+    color: white;
+    height: 40px;
+    border-radius: 10%;
+    padding-top: 5px;
+
+}
+#id4{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: 300;
+    height:95vh;
+    font-size :  67px
+}
+#winnerMessage{
+    align-self: center;
+
+}
+/* .hide{
+    display: none;
+} */
